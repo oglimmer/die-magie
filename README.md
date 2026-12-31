@@ -32,7 +32,15 @@ The letters come from the MEGA65 Open ROMs (LGPL, see `web/LICENSES.txt`).
 
 Needs: `cc65` and `vice` (Homebrew).
 
-## License
+## Licenses
 
-MIT, see `LICENSE`. Only `web/font.bin` is different: it is from the MEGA65 Open ROMs
-(LGPL, see `web/LICENSES.txt`).
+| Part | License |
+| --- | --- |
+| Game, texts, web emulator, tools | MIT, see `LICENSE` |
+| `web/font.bin` (letters on the web page), from the MEGA65 Open ROMs | LGPL 3 or later |
+| Parts of the cc65 C library inside the built C64 programs | zlib |
+| Pictures in `art/`, made with Seedream (AI) | MIT, as far as the author holds rights in them |
+
+Copyright notices and sources are in `web/LICENSES.txt`, the full license texts in `LICENSES/`.
+
+Commodore and C64 are names of their owners. This is a fan project without any connection to them.

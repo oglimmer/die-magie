@@ -6,11 +6,12 @@ const want = new URLSearchParams(location.search).get('lang');
 // navigator.languages is the Accept-Language list of the browser, best language first
 const lang = [want, ...navigator.languages].map(l => l?.slice(0, 2).toLowerCase()).find(l => l === 'de' || l === 'en') ?? 'en';
 const T = {
-  de: {other: 'English', on: 'Ton aus', off: 'Ton an', hint: 'Klicke oder tippe auf das Bild. Dann schreibe Befehle wie NIMM AXT und drücke Return. Spielstände bleiben in diesem Browser.', err: 'Das Spiel konnte nicht geladen werden. Bitte lade die Seite neu.', input: 'Befehl eingeben'},
-  en: {other: 'Deutsch', on: 'Sound off', off: 'Sound on', hint: 'Click or tap the picture. Then type commands like TAKE AXE and press Return. Saved games stay in this browser.', err: 'The game could not be loaded. Please reload the page.', input: 'Type a command'},
+  de: {other: 'English', lic: 'Lizenzen', on: 'Ton aus', off: 'Ton an', hint: 'Klicke oder tippe auf das Bild. Dann schreibe Befehle wie NIMM AXT und drücke Return. Spielstände bleiben in diesem Browser.', err: 'Das Spiel konnte nicht geladen werden. Bitte lade die Seite neu.', input: 'Befehl eingeben'},
+  en: {other: 'Deutsch', lic: 'Licenses', on: 'Sound off', off: 'Sound on', hint: 'Click or tap the picture. Then type commands like TAKE AXE and press Return. Saved games stay in this browser.', err: 'The game could not be loaded. Please reload the page.', input: 'Type a command'},
 }[lang];
 document.documentElement.lang = lang;
 $('lang').textContent = T.other; $('lang').href = '?lang=' + (lang === 'de' ? 'en' : 'de'); $('lang').lang = lang === 'de' ? 'en' : 'de';
+$('lic').textContent = T.lic;
 $('hint').textContent = T.hint; $('type').setAttribute('aria-label', T.input);
 
 const get = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f); return new Uint8Array(await r.arrayBuffer()); };

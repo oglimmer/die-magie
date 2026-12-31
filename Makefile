@@ -54,9 +54,10 @@ quiet-de: build/diemagie-de.d64
 	x64sc $(FAST) -sounddev dummy -autostart $<
 
 # the web page: everything a web server needs, in build/web
-web: build/diemagie.prg build/diemagie-de.prg $(PIC) $(wildcard web/*)
+web: build/diemagie.prg build/diemagie-de.prg $(PIC) $(wildcard web/* LICENSES/*)
 	rm -rf build/web
-	mkdir -p build/web/pics
+	mkdir -p build/web/pics build/web/licenses
+	cp LICENSES/*.txt build/web/licenses/
 	cp web/*.html web/*.css web/*.js web/*.svg web/*.bin web/*.txt build/web/
 	cp build/diemagie.prg build/web/en.prg
 	cp build/diemagie-de.prg build/web/de.prg
