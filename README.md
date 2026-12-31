@@ -31,3 +31,8 @@ The letters come from the MEGA65 Open ROMs (LGPL, see `web/LICENSES.txt`).
 `LANG_DE=1 python3 tools/webtest.py OUTDIR` plays the web version by robot.
 
 Needs: `cc65` and `vice` (Homebrew).
+
+## License
+
+MIT, see `LICENSE`. Only `web/font.bin` is different: it is from the MEGA65 Open ROMs
+(LGPL, see `web/LICENSES.txt`).
