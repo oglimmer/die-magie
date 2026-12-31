@@ -1,0 +1,25 @@
+# nginx serves the static game. No database, no volume.
+image:
+  repository: registry.oglimmer.com/die-magie
+  pullPolicy: Always
+  tag: latest
+
+imagePullSecrets:
+  - name: oglimmerregistrykey
+
+port: 8080
+
+resources:
+  limits:
+    cpu: 200m
+    memory: 64Mi
+  requests:
+    cpu: 10m
+    memory: 16Mi
+
+ingress:
+  className: traefik
+  annotations:
+    cert-manager.io/cluster-issuer: "oglimmer-com-dns"
+  host: die-magie.oglimmer.com
+  tlsSecretName: tls-die-magie-ingress-dns

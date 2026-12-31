@@ -1,0 +1,902 @@
+ Life 
+ Leben 
+
+  Magie 
+  Magie 
+
+  Gold 
+  Gold 
+
+  Lv 
+ St 
+
+, dice 
+, Würfel 
+
+: success)\n
+: geschafft)\n
+
+: failed)\n
+: misslungen)\n
+
+You lose 
+Du verlierst 
+
+ life.\n
+ Leben.\n
+
+All goes dark. Then you hear a small silver bell...
+Alles wird dunkel. Dann hörst du ein kleines silbernes Glöckchen...
+
+\"You helped me, so I help you,\" says the fairy. \"But I can do it only once.\"
+\"Du hast mir geholfen, also helfe ich dir\", sagt die Fee. \"Aber ich kann es nur ein einziges Mal.\"
+
+You wake up in the fairy ring.
+Du wachst im Feenring auf.
+
+You get 
+Du bekommst 
+
+ life back.\n
+ Leben zurück.\n
+
+ fame\n
+ Ruhm\n
+
+You are now level 
+Du bist jetzt Stufe 
+
+! You feel stronger.\n
+! Du fühlst dich stärker.\n
+
+She smiles now. Her bell rings softly.
+Jetzt lächelt sie. Ihr Glöckchen klingt leise.
+
+The chest is open and empty.
+Die Truhe ist offen und leer.
+
+The chest is shut.
+Die Truhe ist zu.
+
+Your rope hangs across the gap.
+Dein Seil hängt über der Lücke.
+
+The dead spider lies on its back.
+Die tote Spinne liegt auf dem Rücken.
+
+The iron gate is open.
+Das Eisentor ist offen.
+
+The iron gate is locked.
+Das Eisentor ist verschlossen.
+
+The coffin is open.
+Der Sarg ist offen.
+
+The coffin is closed.
+Der Sarg ist geschlossen.
+
+The way into the mine is free.
+Der Weg in die Mine ist frei.
+
+A huge troll sits in front of the gate and lets nobody in.
+Ein riesiger Troll sitzt vor dem Tor und lässt niemanden hinein.
+
+Black thorns cover the door.
+Schwarze Dornen bedecken die Tür.
+
+The door is open. A stair goes up.
+Die Tür ist offen. Eine Treppe führt nach oben.
+
+The thorns are burnt. The door is shut.
+Die Dornen sind verbrannt. Die Tür ist zu.
+
+You see: 
+Du siehst: 
+
+Ways: 
+Wege: 
+
+ wants to kill you!
+ will dich töten!
+
+A spider, big as a horse, drops from above!
+Eine Spinne, groß wie ein Pferd, lässt sich von oben herab!
+
+Bones click. A dead knight stands up. \"Nobody... takes... the moon.\"
+Knochen klappern. Ein toter Ritter steht auf. \"Niemand... nimmt... den Mond.\"
+
+A tall shadow with a crown steps out of the wall. \"I was a king without magic,\" it says. \"They laughed. Now I have all of it. And I am still empty.\"
+Ein großer Schatten mit einer Krone tritt aus der Wand. \"Ich war ein König ohne Magie\", sagt er. \"Sie haben gelacht. Jetzt habe ich sie ganz. Und bin immer noch leer.\"
+
+The Hollow King lifts his hand.
+Der Hohle König hebt die Hand.
+
+\"A guest,\" says the dragon. \"Or a meal. TALK to me and we will see.\"
+\"Ein Gast\", sagt der Drache. \"Oder eine Mahlzeit. REDE mit mir, dann sehen wir weiter.\"
+
+You are out of the forest. The air smells of smoke and beer from the east.
+Du hast den Wald hinter dir. Von Osten riecht es nach Rauch und Bier.
+
+A goblin jumps out of the bushes. \"Gold! Give!\"
+Ein Goblin springt aus dem Gebüsch. \"Gold! Hergeben!\"
+
+There is nothing to run from.
+Hier gibt es nichts, wovor du fliehen musst.
+
+Wit
+Geschick
+
+You run!
+Du rennst!
+
+You stumble. The way is blocked!
+Du stolperst. Der Weg ist versperrt!
+
+You cannot go that way.
+Da geht es nicht weiter.
+
+The gap is too wide to jump. You need something to hold on to.
+Die Lücke ist zu breit für einen Sprung. Du brauchst etwas zum Festhalten.
+
+You climb along the rope, hand by hand.
+Du hangelst dich am Seil entlang, Hand für Hand.
+
+Easy!
+Ganz leicht!
+
+Your hand slips! You hit the rocks, but you hold on.
+Deine Hand rutscht ab! Du schlägst gegen die Felsen, aber du hältst dich fest.
+
+The mist swallows you. You follow the blue lights and fall into cold water. At last you crawl back to where you began.
+Der Nebel verschluckt dich. Du folgst den blauen Lichtern und fällst in kaltes Wasser. Am Ende kriechst du dorthin zurück, wo du losgegangen bist.
+
+You need a real light here.
+Hier brauchst du ein richtiges Licht.
+
+It is black as ink down there. You need a light.
+Da unten ist es schwarz wie Tinte. Du brauchst ein Licht.
+
+The troll lifts its club. \"No. Troll thirsty. Troll angry. Go!\"
+Der Troll hebt die Keule. \"Nein. Troll durstig. Troll böse. Weg!\"
+
+After three steps you see nothing. You need a light.
+Nach drei Schritten siehst du nichts mehr. Du brauchst ein Licht.
+
+The door is shut. The three holes beside it are empty.
+Die Tür ist zu. Die drei Löcher daneben sind leer.
+
+The thorns move and point at you. No way through.
+Die Dornen bewegen sich und zeigen auf dich. Kein Durchkommen.
+
+ falls!
+ fällt!
+
+Something silver rolls out of its nest: a tiny bell. More things hang in the webs.
+Etwas Silbernes rollt aus dem Nest: ein winziges Glöckchen. In den Netzen hängt noch mehr.
+
+\"Thank you,\" say the bones. \"Now I can sleep. Take it. Use it well.\"
+\"Danke\", sagen die Knochen. \"Jetzt kann ich schlafen. Nimm ihn. Nutze ihn gut.\"
+
+The ground shakes. The way into the mine is free.
+Der Boden bebt. Der Weg in die Mine ist frei.
+
+The crown hits the floor. There is nobody under it. There never was.
+Die Krone fällt zu Boden. Darunter ist niemand. Da war nie jemand.
+
+It is silent. Only the light in the cage flickers. Will you FREE it? Or TAKE it?
+Es ist still. Nur das Licht im Käfig flackert. Willst du es BEFREIEN? Oder NEHMEN?
+
+You find 
+Du findest 
+
+ gold in its pocket.\n
+ Gold in seiner Tasche.\n
+
+ attacks: 
+ greift an: 
+
+it misses.
+daneben.
+
+you jump aside!
+du springst zur Seite!
+
+it hits!
+Treffer!
+
+You hit for 
+Du triffst für 
+
+ has 
+ hat noch 
+
+ life left.\n
+ Leben.\n
+
+The thorns bite back. Try fire.
+Die Dornen beißen zurück. Versuche es mit Feuer.
+
+Leave it alone. The way is free.
+Lass ihn in Ruhe. Der Weg ist frei.
+
+You draw your weapon. The troll grins.
+Du ziehst deine Waffe. Der Troll grinst.
+
+\"How cute,\" says the dragon, and it sneezes fire.
+\"Wie süß\", sagt der Drache und niest Feuer.
+
+You are a hero, not a murderer.
+Du bist ein Held, kein Mörder.
+
+There is nothing to fight here.
+Hier gibt es nichts zu bekämpfen.
+
+Your weapon goes through him like smoke. You need silver or magic!
+Deine Waffe geht durch ihn hindurch wie durch Rauch. Du brauchst Silber oder Magie!
+
+Might
+Kraft
+
+You almost hit your own foot!
+Fast hättest du deinen eigenen Fuß getroffen!
+
+You miss.
+Daneben.
+
+A master hit!
+Ein Meisterschlag!
+
+You do not know any magic words yet.
+Du kennst noch keine Zauberworte.
+
+Your magic words:
+Deine Zauberworte:
+
+ LUX (light, 1)
+ LUX (Licht, 1)
+
+ FLAM (fire, 3)
+ FLAM (Feuer, 3)
+
+ SANA (heal, 3)
+ SANA (Heilung, 3)
+
+That is not a magic word.
+Das ist kein Zauberwort.
+
+You say it, but nothing happens. Somebody must teach you.
+Du sprichst es aus, aber nichts passiert. Jemand muss es dich lehren.
+
+Your light already follows you.
+Dein Licht folgt dir schon.
+
+\"That is my trick,\" says the dragon.
+\"Das ist mein Trick\", sagt der Drache.
+
+Better do not burn things here.
+Hier solltest du lieber nichts anzünden.
+
+You are not hurt.
+Du bist nicht verletzt.
+
+You have not enough Magie in you. REST a while.
+Du hast nicht genug Magie in dir. RASTE eine Weile.
+
+\"LUX!\" A small ball of light jumps out of your hand. It will follow you.
+\"LUX!\" Eine kleine Lichtkugel springt aus deiner Hand. Sie wird dir folgen.
+
+\"SANA!\" Warmth runs through you.
+\"SANA!\" Wärme strömt durch dich.
+
+\"FLAM!\" Fire shoots from your fingers.
+\"FLAM!\" Feuer schießt aus deinen Fingern.
+
+Heart
+Herz
+
+The fire flies past and dies.
+Das Feuer fliegt vorbei und erlischt.
+
+\"FLAM!\" The thorns scream and burn to ash. Behind them you see a door of black iron.
+\"FLAM!\" Die Dornen schreien und verbrennen zu Asche. Dahinter siehst du eine Tür aus schwarzem Eisen.
+
+There is no answer. Only teeth.
+Keine Antwort. Nur Zähne.
+
+You see nobody like that here.
+So jemanden siehst du hier nicht.
+
+\"Find the three shards: sun, moon and star. They open the Thorn Tower, far in the north. Die Magie is locked in there!\"
+\"Finde die drei Splitter: Sonne, Mond und Stern. Sie öffnen den Dornenturm, weit im Norden. Dort ist Die Magie eingesperrt!\"
+
+\"The spider in the east took my silver bell! Without it I cannot do magic. Bring it back, and I will teach you a word of light.\"
+\"Die Spinne im Osten hat mein Silberglöckchen gestohlen! Ohne es kann ich nicht zaubern. Bring es mir, und ich lehre dich ein Wort des Lichts.\"
+
+\"Potions! Red potions! 4 gold and you live a little longer! And look into the old well. People threw coins into it when there still was magic.\"
+\"Tränke! Rote Tränke! 4 Gold, und du lebst etwas länger! Und schau in den alten Brunnen. Die Leute warfen Münzen hinein, als es noch Magie gab.\"
+
+\"Ale is 3 gold. Heroes SLEEP for free, they die so soon. The old gravedigger there knows the crypt. And they say the troll at the mine drinks like a hole.\"
+\"Ein Bier kostet 3 Gold. Helden SCHLAFEN umsonst, sie sterben so früh. Der alte Totengräber dort kennt die Gruft. Und der Troll an der Mine soll saufen wie ein Loch.\"
+
+\"The moon lies in the crypt. Sir Aldric guards it. He is dead, but he is good at it.\"
+\"Der Mond liegt in der Gruft. Sir Aldric bewacht ihn. Er ist tot, aber er macht es gut.\"
+
+\"The key to the crypt? Yes, I have it. But my throat is so dry... Bring me an ale and we can talk.\"
+\"Der Schlüssel zur Gruft? Ja, den habe ich. Aber mein Hals ist so trocken... Bring mir ein Bier, dann reden wir.\"
+
+\"Fire opens the thorns. Three shards open the door. What opens the king, hm? Silver, my dear. Silver.\"
+\"Feuer öffnet die Dornen. Drei Splitter öffnen die Tür. Und was öffnet den König, hm? Silber, mein Schatz. Silber.\"
+
+\"My soup needs a glowcap. It grows in the swamp. GIVE me one, and I give you fire.\"
+\"Meiner Suppe fehlt ein Leuchtpilz. Er wächst im Sumpf. GIB mir einen, und ich gebe dir Feuer.\"
+
+\"Best blade I ever made. Bring it back with a story!\"
+\"Die beste Klinge, die ich je gemacht habe. Bring sie mit einer Geschichte zurück!\"
+
+\"The Hollow King's men took all my weapons. Iron does not hurt him anyway. Silver does! Bring me silver ore from the crystal cave, and I make you a sword.\"
+\"Die Männer des Hohlen Königs haben alle meine Waffen geholt. Eisen tut ihm sowieso nicht weh. Silber schon! Bring mir Silbererz aus der Kristallhöhle, und ich mache dir ein Schwert.\"
+
+\"Troll guard gate. Troll thirsty. No ale, no go.\"
+\"Troll bewacht Tor. Troll durstig. Kein Bier, kein Weg.\"
+
+\"You have your shard. Go, before I get hungry.\"
+\"Du hast deinen Splitter. Geh, bevor ich Hunger bekomme.\"
+
+\"You want the sun shard. Then solve my riddle:
+\"Du willst den Sonnensplitter. Dann löse mein Rätsel:
+
+Kings hunt me, but no chain can hold me long. The well gave me for free, the witch sells me by the word. I am dying in a tower, and the world goes grey. SAY my name!\"
+Könige jagen mich, doch keine Kette hält mich lange. Der Brunnen gab mich umsonst, die Hexe verkauft mich Wort für Wort. Ich sterbe in einem Turm, und die Welt wird grau. SAG meinen Namen!\"
+
+You talk to yourself. It helps a little.
+Du redest mit dir selbst. Es hilft ein wenig.
+
+The dragon closes its eyes. \"Magie. Yes. I can still smell it. Take the shard, little one, and bring it back to us.\"
+Der Drache schließt die Augen. \"Magie. Ja. Ich kann sie noch riechen. Nimm den Splitter, Kleines, und bring sie uns zurück.\"
+
+You get the sun shard!
+Du bekommst den Sonnensplitter!
+
+\"Wrong,\" says the dragon, and it coughs a small flame at you.
+\"Falsch\", sagt der Drache und hustet dir eine kleine Flamme entgegen.
+
+You say it out loud. The world does not answer.
+Du sagst es laut. Die Welt antwortet nicht.
+
+Give what?
+Was willst du geben?
+
+They want to trade, not to beg. Try BUY.
+Hier wird gehandelt, nicht geschenkt. Versuche KAUFE.
+
+You do not have that.
+Das hast du nicht.
+
+Too late for gifts!
+Zu spät für Geschenke!
+
+Nobody here wants it.
+Das will hier niemand.
+
+The fairy rings the bell, and for a moment the wood is green again. \"Thank you! Now hear my word: LUX. CAST it when the dark is too deep.\"
+Die Fee läutet das Glöckchen, und für einen Moment ist der Wald wieder grün. \"Danke! Nun höre mein Wort: LUX. ZAUBERE es, wenn das Dunkel zu tief ist.\"
+
+You learn the magic word LUX!
+Du lernst das Zauberwort LUX!
+
+\"Mmm. Fresh.\" She drops it into the soup and whispers into your ear. It burns.
+\"Mmm. Frisch.\" Sie wirft ihn in die Suppe und flüstert dir etwas ins Ohr. Es brennt.
+
+You learn the magic word FLAM!
+Du lernst das Zauberwort FLAM!
+
+He drinks it in one go. \"Ahh. Here is the key. And if the dead man stands up: hit him again.\"
+Er trinkt es in einem Zug. \"Ahh. Hier ist der Schlüssel. Und wenn der Tote aufsteht: schlag ihn noch einmal.\"
+
+You get the iron key!
+Du bekommst den Eisenschlüssel!
+
+\"ALE!\" The troll drinks the ale, eats the mug, falls over and snores.
+\"BIER!\" Der Troll trinkt das Bier, frisst den Krug, fällt um und schnarcht.
+
+The way into the mine is free!
+Der Weg in die Mine ist frei!
+
+The dwarf works for hours. The hammer sings. At last he puts a shining blade into your hands.
+Der Zwerg arbeitet stundenlang. Der Hammer singt. Endlich legt er dir eine glänzende Klinge in die Hände.
+
+You get the silver sword!
+Du bekommst das Silberschwert!
+
+\"No, thank you. Keep it.\"
+\"Nein, danke. Behalte es.\"
+
+You see nothing special about that.
+Daran ist nichts Besonderes.
+
+Three shards open the tower: sun, moon and star.
+Drei Splitter öffnen den Turm: Sonne, Mond und Stern.
+
+You have to GO there to see more.
+Du musst dorthin GEHEN, um mehr zu sehen.
+
+It has 
+Es hat noch 
+
+ life left. It looks angry.\n
+ Leben. Es sieht wütend aus.\n
+
+Only old bones.
+Nur alte Knochen.
+
+You cut through the webs. You find 3 gold. And there, between the bones, something shines like a cold star!
+Du schneidest die Netze auf. Du findest 3 Gold. Und da, zwischen den Knochen, leuchtet etwas wie ein kalter Stern!
+
+You found the star shard. TAKE it!
+Du hast den Sternsplitter gefunden. NIMM ihn!
+
+Dry and empty.
+Trocken und leer.
+
+The well is dry, but old wishes lie on the ground. You climb down and take 5 gold. Sorry, wishes.
+Der Brunnen ist trocken, aber am Grund liegen alte Wünsche. Du kletterst hinab und nimmst 5 Gold. Verzeihung, ihr Wünsche.
+
+Empty.
+Leer.
+
+Heavy oak. The lid is stuck. You could OPEN it by force.
+Schwere Eiche. Der Deckel klemmt. Du könntest sie mit Gewalt ÖFFNEN.
+
+The rope holds. You can go north.
+Das Seil hält. Du kannst nach Norden.
+
+With a long rope, tied to the posts, you could get across.
+Mit einem langen Seil an den Pfosten kämst du hinüber.
+
+Empty now.
+Jetzt ist er leer.
+
+A half moon is cut into the lid. You could OPEN it.
+In den Deckel ist ein Halbmond gemeißelt. Du könntest ihn ÖFFNEN.
+
+It is open. Cold air comes up.
+Es ist offen. Kalte Luft steigt auf.
+
+Locked. A small skull is over the keyhole.
+Verschlossen. Über dem Schlüsselloch sitzt ein kleiner Totenkopf.
+
+You cannot reach it. The thorns are in the way.
+Du kommst nicht heran. Die Dornen sind im Weg.
+
+It is open.
+Sie ist offen.
+
+Three holes: a sun, a moon and a star. Something must go in.
+Drei Löcher: eine Sonne, ein Mond und ein Stern. Da muss etwas hinein.
+
+Her wings shine like dew.
+Ihre Flügel glänzen wie Tau.
+
+Only ash.
+Nur Asche.
+
+It will not stop you any more.
+Er hält dich nicht mehr auf.
+
+You do not see that here.
+Das siehst du hier nicht.
+
+You take 
+Du nimmst 
+
+Not now! You are in a fight!
+Nicht jetzt! Du kämpfst gerade!
+
+There is nothing to take.
+Hier gibt es nichts zu nehmen.
+
+You already have it.
+Das hast du schon.
+
+The gravedigger slaps your hand. \"First an ale!\"
+Der Totengräber haut dir auf die Finger. \"Erst ein Bier!\"
+
+You have to BUY it.
+Das musst du KAUFEN.
+
+\"One coin?\" says the dragon. \"Really?\" Then all is fire.
+\"Eine Münze?\" sagt der Drache. \"Wirklich?\" Dann ist alles Feuer.
+
+She bites your finger.
+Sie beißt dir in den Finger.
+
+You cannot take that.
+Das kannst du nicht nehmen.
+
+Take what?
+Was willst du nehmen?
+
+Leave it where it is.
+Lass es, wo es ist.
+
+You put it down.
+Du legst es hin.
+
+You carry: 
+Du trägst: 
+
+nothing.
+nichts.
+
+It is already open.
+Das ist schon offen.
+
+Crack! The lid flies open. You find 6 gold.
+Krach! Der Deckel springt auf. Du findest 6 Gold.
+
+There is a red potion, too.
+Ein roter Trank liegt auch darin.
+
+It does not move. Try again!
+Sie bewegt sich nicht. Versuche es noch einmal!
+
+It does not move. Try again, or find a tool.
+Sie bewegt sich nicht. Versuche es noch einmal, oder such ein Werkzeug.
+
+The knight stands in your way!
+Der Ritter steht dir im Weg!
+
+The stone lid slides away. You take a strong shield, 4 gold and a pale splinter of light.
+Der Steindeckel gleitet zur Seite. Du nimmst einen festen Schild, 4 Gold und einen blassen Lichtsplitter.
+
+You get the moon shard!
+Du bekommst den Mondsplitter!
+
+It is locked. You need the key. Who works with graves?
+Es ist verschlossen. Du brauchst den Schlüssel. Wer arbeitet mit Gräbern?
+
+The key turns with a scream. The gate is open. The stair goes down.
+Der Schlüssel dreht sich mit einem Schrei. Das Tor ist offen. Die Treppe führt nach unten.
+
+The thorns are in the way.
+Die Dornen sind im Weg.
+
+It is open. Go up!
+Sie ist offen. Geh hinauf!
+
+The holes wait for light. You still need:
+Die Löcher warten auf Licht. Dir fehlt noch:
+
+ the star.
+ der Stern.
+
+ the moon.
+ der Mond.
+
+ the sun.
+ die Sonne.
+
+Star, moon and sun jump out of your hands into the wall. The tower shakes. The door opens, and a stair leads up.
+Stern, Mond und Sonne springen aus deinen Händen in die Wand. Der Turm bebt. Die Tür geht auf, und eine Treppe führt nach oben.
+
+You cannot open that.
+Das kannst du nicht öffnen.
+
+You have no potion.
+Du hast keinen Trank.
+
+Cherries and iron. 
+Kirschen und Eisen. 
+
+You have no ale.
+Du hast kein Bier.
+
+The room turns a little. 
+Der Raum dreht sich ein wenig. 
+
+Better not.
+Lieber nicht.
+
+You cannot drink that.
+Das kannst du nicht trinken.
+
+Your teeth survive. 
+Deine Zähne überleben es. 
+
+It looks at you. You put it away again.
+Er schaut dich an. Du steckst ihn wieder weg.
+
+You cannot eat that.
+Das kannst du nicht essen.
+
+\"Day 1: The colours are going away. Day 9: The bridge fell. I tie a rope to the posts tomorrow. Day 12: A shadow with a crown walks at night. It has no face. The witch says only silver hurts it. Day 13: Somebody knocks.\"
+\"Tag 1: Die Farben verschwinden. Tag 9: Die Brücke ist eingestürzt. Morgen binde ich ein Seil an die Pfosten. Tag 12: Nachts geht ein Schatten mit einer Krone um. Er hat kein Gesicht. Die Hexe sagt, nur Silber tut ihm weh. Tag 13: Es klopft.\"
+
+SANA. The word that heals.
+SANA. Das Wort, das heilt.
+
+You follow the old letters with your finger. S. A. N. A. The stone gets warm.
+Du folgst den alten Zeichen mit dem Finger. S. A. N. A. Der Stein wird warm.
+
+You learn the magic word SANA! It heals you.
+Du lernst das Zauberwort SANA! Es heilt dich.
+
+Read what?
+Was willst du lesen?
+
+The shards are cold here. They belong to the Thorn Tower.
+Die Splitter sind hier kalt. Sie gehören zum Dornenturm.
+
+How? Try another word.
+Wie? Versuche ein anderes Wort.
+
+You throw the rope over the far post and tie it well. Now you can cross to the north.
+Du wirfst das Seil über den Pfosten drüben und knotest es fest. Jetzt kannst du nach Norden hinüber.
+
+There is nothing to tie it to.
+Hier kannst du es nirgends festbinden.
+
+It fits nothing here.
+Der passt hier nirgends.
+
+Ping! Far away, a fairy lifts her head.
+Pling! Weit weg hebt eine Fee den Kopf.
+
+You hold it proudly. That is all.
+Du hältst es stolz in der Hand. Das ist alles.
+
+One ale at a time.
+Immer nur ein Bier auf einmal.
+
+You left your ale somewhere. Go and find it.
+Du hast dein Bier irgendwo stehen lassen. Geh es suchen.
+
+\"No money? Then wash the mugs.\" You wash for an hour and get your ale.
+\"Kein Geld? Dann spül die Krüge.\" Du spülst eine Stunde lang und bekommst dein Bier.
+
+You pay 3 gold and get a mug of dark ale.
+Du zahlst 3 Gold und bekommst einen Krug dunkles Bier.
+
+\"One potion per hero! You still have one somewhere.\"
+\"Ein Trank pro Held! Deiner muss noch irgendwo sein.\"
+
+\"4 gold, my friend. I have children. Or cats.\"
+\"4 Gold, mein Freund. Ich habe Kinder. Oder Katzen.\"
+
+You pay 4 gold and get a red potion.
+Du zahlst 4 Gold und bekommst einen roten Trank.
+
+Nobody sells that here.
+Das verkauft hier niemand.
+
+Now? Really?
+Jetzt? Im Ernst?
+
+You sleep in a real bed. In your dream a small light calls your name. You wake up fresh.
+Du schläfst in einem richtigen Bett. Im Traum ruft ein kleines Licht deinen Namen. Du wachst erholt auf.
+
+You cannot sleep in a place like this.
+An so einem Ort kannst du nicht schlafen.
+
+You sit down and close your eyes for a while.
+Du setzt dich hin und schließt eine Weile die Augen.
+
+Something pulls at your boots. A goblin!
+Etwas zerrt an deinen Stiefeln. Ein Goblin!
+
+, level 
+, Stufe 
+
+Might 
+Kraft 
+
+  Wit 
+  Geschick 
+
+  Heart 
+  Herz 
+
+Fame 
+Ruhm 
+
+ of 100, turns 
+ von 100, Züge 
+
+-- key --
+-- Taste --
+
+Type short commands. Examples:
+Schreibe kurze Befehle. Beispiele:
+
+NORTH or N, E, S, W, UP, DOWN
+NORDEN oder N, O, S, W, HOCH, RUNTER
+
+LOOK, EXAMINE WELL, TAKE AXE, DROP AXE
+SCHAU, UNTERSUCHE BRUNNEN, NIMM AXT
+
+TALK TO WITCH, GIVE ALE TO TROLL
+REDE MIT HEXE, GIB TROLL BIER
+
+OPEN CHEST, USE ROPE, READ DIARY
+ÖFFNE TRUHE, BENUTZE SEIL, LIES BUCH
+
+BUY ALE, DRINK POTION, EAT BREAD
+KAUFE BIER, TRINK TRANK, ISS BROT
+
+ATTACK or A, FLEE, REST, SLEEP
+KÄMPFE oder K, FLIEH, RASTE, SCHLAF
+
+CAST LUX, SAY something
+ZAUBERE LUX, SAG etwas, LEGE AXT AB
+
+INVENTORY or I, STATS, MAP
+INVENTAR oder I, WERTE, KARTE
+
+SAVE, LOAD, QUIT, PICTURES (on/off)
+SPEICHERN, LADEN, ENDE, BILDER (an/aus)
+
+F1 look, F3 bag, F5 map, F7 help
+F1 Schau F3 Inventar F5 Karte F7 Hilfe\nStatt Ä, Ö, Ü, ß geht AE, OE, UE, SS.
+
+Dice: a d20 must be equal to or below your Might, Wit or Heart.
+Würfel: Der W20 darf höchstens so hoch sein wie Kraft, Geschick oder Herz.
+
+The Hollow King stands before the cage!
+Der Hohle König steht vor dem Käfig!
+
+That does not work here.
+Das geht hier nicht.
+
+Go in where? Tell me a direction.
+Wohinein? Nenne mir eine Richtung.
+
+Which way? Tell me a direction.
+Welcher Weg? Nenne mir eine Richtung.
+
+Go where? Try NORTH, EAST, SOUTH or WEST.
+Wohin? Versuche NORDEN, OSTEN, SÜDEN oder WESTEN.
+
+Not in a fight!
+Nicht im Kampf!
+
+Saving to disk...
+Speichere auf Diskette...
+
+Saved.
+Gespeichert.
+
+The disk does not work.
+Die Diskette geht nicht.
+
+Loading...
+Lade...
+
+Loaded.
+Geladen.
+
+No saved game found.
+Kein Spielstand gefunden.
+
+Really quit? (Y/N)
+Wirklich aufhören? (J/N)
+
+Pictures are on.
+Die Bilder sind an.
+
+Pictures are off.
+Die Bilder sind aus.
+
+Time goes by.
+Die Zeit vergeht.
+
+You do it with passion. Somewhere a dog howls.
+Du tust es mit Leidenschaft. Irgendwo heult ein Hund.
+
+Something very big breathes in the east.
+Im Osten atmet etwas sehr Großes.
+
+The world is too quiet.
+Die Welt ist zu still.
+
+A hollow voice says: Wrong game.
+Eine hohle Stimme sagt: Falsches Spiel.
+
+I do not understand that. Type HELP.
+Das verstehe ich nicht. Schreibe HILFE.
+
+Who are you?
+Wer bist du?
+
+1  WARRIOR  strong arm, slow head
+1  KRIEGER    starker Arm, langsam
+
+2  RANGER   quick and clever
+2  WALDLÄUFER flink und schlau
+
+3  MAGE     weak arm, strong magic
+3  MAGIER     schwacher Arm, viel Magie
+
+Press 1, 2 or 3.\n
+Drücke 1, 2 oder 3.\n
+
+Once, magic was in all things: in water, in bread, in songs. The people called it Die Magie, and it was alive.
+Einst war Magie in allen Dingen: im Wasser, im Brot, in den Liedern. Die Menschen nannten sie Die Magie, und sie lebte.
+
+Then the wells went dry. The colours went grey. Children forgot how to laugh.
+Dann versiegten die Brunnen. Die Farben wurden grau. Kinder verlernten das Lachen.
+
+Something took Die Magie away. The old people point to the north, to the forest. Nobody dares to go.
+Etwas hat Die Magie geholt. Die Alten zeigen nach Norden, zum Wald. Niemand wagt sich hinein.
+
+Nobody but you.
+Niemand außer dir.
+
+(Type HELP to see the commands.)
+(HILFE zeigt dir die Befehle.)
+
+You fall. The world goes grey, then dark.
+Du fällst. Die Welt wird grau, dann dunkel.
+
+Your story ends here. But stories can be told again.
+Hier endet deine Geschichte. Aber Geschichten kann man neu erzählen.
+
+You hit the glass. It breaks like thin ice.
+Du schlägst gegen das Glas. Es bricht wie dünnes Eis.
+
+The light jumps out, runs once around your head, laughs, and shoots through the roof. The black glass falls like rain.
+Das Licht springt heraus, saust einmal um deinen Kopf, lacht und schießt durch das Dach. Das schwarze Glas fällt wie Regen.
+
+Below you the forest turns green. The well fills with water. A fairy rings a bell, a dragon opens both eyes, a troll dreams of ale.
+Unter dir wird der Wald grün. Der Brunnen füllt sich mit Wasser. Eine Fee läutet ein Glöckchen, ein Drache öffnet beide Augen, ein Troll träumt von Bier.
+
+Die Magie is free. It belongs to nobody. So it belongs to everybody.
+Die Magie ist frei. Sie gehört niemandem. Also gehört sie allen.
+
+YOU HAVE WON. THE GOOD END.
+DU HAST GEWONNEN. DAS GUTE ENDE.
+
+You open your hands and take the light into yourself.
+Du öffnest die Hände und nimmst das Licht in dich auf.
+
+It is warm. It is endless. You can do everything now.
+Es ist warm. Es ist endlos. Du kannst jetzt alles.
+
+Outside, the last colour leaves the world. The crown on the floor fits you well.
+Draußen verlässt die letzte Farbe die Welt. Die Krone am Boden passt dir gut.
+
+Many years later a young hero climbs the stair with a silver sword. You try to remember your name.
+Viele Jahre später steigt ein junger Held mit einem Silberschwert die Treppe hinauf. Du versuchst, dich an deinen Namen zu erinnern.
+
+THE DARK END. YOU ARE THE HOLLOW KING.
+DAS DUNKLE ENDE. DU BIST DER HOHLE KÖNIG.
+
+Press RETURN.
+Drücke RETURN.
+
+No saved game found. A new story begins.
+Kein Spielstand gefunden. Eine neue Geschichte beginnt.
+
+              -- key --
+             -- Taste --
+
+look
+schau
+
+inventory
+inventar
+
+map
+karte
+
+help
+hilfe
+
+loading...
+lade...
+
+a tale of the last light
+die sage vom letzten licht
+
+  n = new game   l = load game
+  n = neues spiel   l = laden

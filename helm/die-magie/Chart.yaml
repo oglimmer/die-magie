@@ -1,0 +1,6 @@
+apiVersion: v2
+name: die-magie
+description: Die Magie, a C64 text adventure in the browser (static files on nginx)
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

@@ -1,0 +1,4 @@
+font.bin is chargen_openroms.rom from the MEGA65 Open ROMs project,
+https://github.com/MEGA65/open-roms
+Copyright Paul Gardner-Stephen, 2019; Roman Standzikowski (FeralChild64), 2019-2021.
+GNU Lesser General Public License, version 3 or later: https://www.gnu.org/licenses/lgpl-3.0.html
